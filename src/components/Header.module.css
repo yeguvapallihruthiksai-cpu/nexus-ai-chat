@@ -1,0 +1,134 @@
+.header {
+  padding: 14px 20px;
+  border-bottom: 1px solid #1e1b2e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(12, 10, 21, 0.93);
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoSection {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e8e4f8;
+  letter-spacing: 0.5px;
+}
+
+.status {
+  font-size: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.online { color: #4ade80; }
+.loading { color: #a78bfa; }
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #4ade80;
+}
+
+.dotLoading {
+  background: #a78bfa;
+  animation: pulse 1s infinite;
+}
+
+.right {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.count {
+  font-size: 11px;
+  color: #6b6490;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.historyBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #7c3aed;
+  background: rgba(124, 58, 237, 0.15);
+  color: #c4b5fd;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.historyBtn:hover {
+  background: rgba(124, 58, 237, 0.3);
+  color: #e8e4f8;
+}
+
+.newChatBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #4ade80;
+  background: rgba(74, 222, 128, 0.1);
+  color: #4ade80;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.newChatBtn:hover {
+  background: rgba(74, 222, 128, 0.2);
+  color: #6ee7a0;
+}
+
+.clearBtn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #2d2844;
+  background: #13111d;
+  color: #8b83a8;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Space Mono', monospace;
+  transition: all 0.2s;
+}
+
+.clearBtn:hover {
+  background: #1e1b2e;
+  color: #c4b5fd;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}

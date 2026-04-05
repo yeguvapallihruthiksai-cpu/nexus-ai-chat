@@ -1,0 +1,146 @@
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 100;
+    animation: fadeIn 0.2s ease;
+  }
+  
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 320px;
+    height: 100vh;
+    background: #13111d;
+    border-right: 1px solid #2d2844;
+    display: flex;
+    flex-direction: column;
+    animation: slideIn 0.3s ease;
+    z-index: 101;
+  }
+  
+  .header {
+    padding: 20px;
+    border-bottom: 1px solid #2d2844;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #c4b5fd;
+    font-family: 'Space Mono', monospace;
+  }
+  
+  .closeBtn {
+    background: none;
+    border: 1px solid #2d2844;
+    color: #8b83a8;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 6px 10px;
+    border-radius: 8px;
+    transition: all 0.2s;
+  }
+  
+  .closeBtn:hover {
+    background: #1e1b2e;
+    color: #c4b5fd;
+  }
+  
+  .list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+  }
+  
+  .item {
+    padding: 14px 16px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s;
+  }
+  
+  .item:hover {
+    background: #1e1b2e;
+    border-color: #2d2844;
+  }
+  
+  .item.active {
+    background: #1e1b2e;
+    border-color: #7c3aed;
+  }
+  
+  .itemContent {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .itemTitle {
+    font-size: 13px;
+    color: #e0ddf0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 4px;
+  }
+  
+  .itemMeta {
+    font-size: 10px;
+    color: #6b6490;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  
+  .deleteBtn {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    opacity: 0;
+    transition: all 0.2s;
+  }
+  
+  .item:hover .deleteBtn {
+    opacity: 0.6;
+  }
+  
+  .deleteBtn:hover {
+    opacity: 1 !important;
+    background: #2d1320;
+  }
+  
+  .empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: #6b6490;
+    font-size: 14px;
+  }
+  
+  .emptyHint {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #4d4770;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes slideIn {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
